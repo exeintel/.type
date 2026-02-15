@@ -1,0 +1,31 @@
+=======================================
+PROJECT: .type
+DEVELOPER: ExEintel
+VERSION: 1.0.0
+DATE: 2024
+=======================================
+
+DESCRIPTION:
+.type is a Windows utility for creating custom file associations.
+It allows users to register new file extensions and associate them
+with specific applications and icons.
+
+PURPOSE:
+- Simplify file type registration on Windows
+- Automate registry modifications
+- Provide portable configuration-based setup
+
+TECHNOLOGY:
+- Windows Batch Scripting
+- Windows Registry (.reg files)
+- UAC elevation handling
+
+FILES:
+- run.bat       : Entry point with admin check
+- Data/serves.bat : Main processing logic
+- config.ini    : User configuration
+- release/      : Generated registry files
+
+SECURITY:
+Requires Administrator privileges to modify Windows Registry.
+All changes are reversible through registry editor.

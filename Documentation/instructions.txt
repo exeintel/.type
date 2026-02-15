@@ -1,0 +1,48 @@
+╔══════════════════════════════════════════════════════════════╗
+║                    .type - INSTRUCTIONS                      ║
+║                      Developer: ExEintel                     ║
+╚══════════════════════════════════════════════════════════════╝
+
+QUICK START:
+1. Edit Data\config.ini with your settings
+2. Run run.bat as Administrator
+3. Check release\ folder for generated .reg file
+
+CONFIGURATION (config.ini):
+───────────────────────────
+type .xxx    - Set file extension (dot required)
+             Example: type .es
+             
+ico C:\path  - Set icon path (optional)
+             Example: ico C:\icons\file.ico
+             Default: Windows system icon
+             
+as C:\path   - Set program path (required)
+             Example: as C:\Program Files\App.exe
+
+EXAMPLE CONFIGURATION:
+──────────────────────
+type .myapp
+ico C:\MyApp\icon.ico
+as C:\MyApp\myapp.exe
+
+IMPORTANT NOTES:
+────────────────
+• Always include dot in type (e.g., .txt not txt)
+• Use full paths for icon and program
+• Program path must exist for association to work
+• Run as Administrator (script will request elevation)
+• Generated .reg files stored in Data\release\
+
+TROUBLESHOOTING:
+────────────────
+• "Access denied" → Run as Administrator
+• "File not found" → Check paths in config.ini
+• Icon not showing → Restart Explorer or reboot
+• Association not working → Verify program path exists
+
+UNINSTALL:
+──────────
+To remove association, delete these registry keys:
+HKEY_CLASSES_ROOT\.[your_extension]
+HKEY_CLASSES_ROOT\[Extension]File
